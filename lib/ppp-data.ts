@@ -91,8 +91,8 @@ export function calculatePPPRate(
  * Falls back to static data if API fails
  */
 export async function fetchPPPRateFromAPI(
-  baseCountry: CountryCode,
-  targetCountry: CountryCode,
+  baseCountry: string,
+  targetCountry: string,
   baseCurrency: string,
   targetCurrency: string
 ): Promise<{ rate: number; source: "api" | "static" }> {

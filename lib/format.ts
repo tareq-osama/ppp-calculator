@@ -1,7 +1,6 @@
-import type { CurrencyCode } from "@/types/calculator";
 import { getCurrencyByCode } from "./constants";
 
-export function formatCurrency(value: number, currencyCode: CurrencyCode): string {
+export function formatCurrency(value: number, currencyCode: string): string {
   const currency = getCurrencyByCode(currencyCode);
   
   // Check if value is a whole number

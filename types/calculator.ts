@@ -2,10 +2,10 @@ export type CurrencyCode = "USD" | "EUR" | "GBP" | "TRY" | "AED" | "EGP" | "SAR"
 export type CountryCode = "US" | "TR" | "AE" | "EG" | "SA" | "DE" | "FR" | "GB" | "IN" | "PK" | "MA" | "QA" | "KW" | "OM" | "JO" | "ES" | "IT";
 
 export interface CalculatorInput {
-  baseCountry: CountryCode;
-  baseCurrency: CurrencyCode;
-  targetCountry: CountryCode;
-  targetCurrency: CurrencyCode;
+  baseCountry: string;
+  baseCurrency: string;
+  targetCountry: string;
+  targetCurrency: string;
   priceBase: number;     // per unit
   revBase: number;       // monthly revenue
   revBaseAnnual: number; // annual revenue

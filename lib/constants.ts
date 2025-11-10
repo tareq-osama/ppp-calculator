@@ -49,11 +49,11 @@ export const CURRENCIES: Currency[] = [
   { code: "INR", name: "Indian Rupee", symbol: "₹" },
 ];
 
-export function getCurrencyByCode(code: CurrencyCode): Currency | undefined {
+export function getCurrencyByCode(code: string): Currency | undefined {
   return CURRENCIES.find(c => c.code === code);
 }
 
-export function getCountryByCode(code: CountryCode): Country | undefined {
+export function getCountryByCode(code: string): Country | undefined {
   return COUNTRIES.find(c => c.code === code);
 }
 
